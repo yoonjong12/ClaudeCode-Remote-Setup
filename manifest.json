@@ -1,0 +1,36 @@
+{
+  "_metadata": {
+    "major_version": 1,
+    "minor_version": 1
+  },
+  "display_information": {
+    "name": "CC-remote",
+    "description": "Claude Code remote session launcher"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "CC-remote",
+      "always_online": true
+    },
+    "slash_commands": [
+      {
+        "command": "/claude",
+        "description": "Start a new Claude Code remote session",
+        "usage_hint": "new | list | resume [id] | kill-all",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "commands"
+      ]
+    }
+  },
+  "settings": {
+    "socket_mode_enabled": true,
+    "is_hosted": false,
+    "token_rotation_enabled": false
+  }
+}
